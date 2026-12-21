@@ -118,11 +118,11 @@ html{scroll-padding-top:80px;scroll-behavior:smooth}
 <style>
 .sections{background:var(--char);color:#fff;padding-block:72px}
 .sections h2{margin-bottom:8px}.sections .sub{color:#cfcfcf;margin:0 0 32px}
-.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:14px}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:14px}
 .cat{background:#323232;border-radius:18px;padding:22px 16px;text-align:center;text-decoration:none;color:#fff;transition:transform .15s}
 .cat:hover{transform:translateY(-3px);background:#3a3a3a}
-.cat svg{width:96px;height:96px;display:block;margin:0 auto 12px;background:#f6f3ee;border-radius:50%;padding:8px}
-.cat{padding:24px 14px}
+.cat img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;border-radius:12px;margin:0 0 12px;background:#444}
+.cat{padding:10px 10px 16px}
 .cat b{font-size:18px}
 </style>
 <section class="sections" id="sections">
@@ -206,8 +206,9 @@ const ic={
  dairy:`<svg viewBox="0 0 120 120"><path d="M38 24h28v10l10 12v58H28V46l10-12z" fill="#fff" stroke="#dfe6ee" stroke-width="2"/><rect x="36" y="16" width="32" height="10" rx="3" fill="#2f7fd1"/><path d="M28 64h48v26H28z" fill="#2f7fd1"/><path d="M28 64c8-6 16 6 24 0s16 6 24 0" fill="#fff"/><rect x="78" y="62" width="28" height="42" rx="6" fill="#fff" stroke="#dfe6ee" stroke-width="2"/><rect x="76" y="56" width="32" height="10" rx="3" fill="#3fae5a"/><text x="92" y="88" text-anchor="middle" font-family="Tajawal,Tahoma" font-weight="800" font-size="11" fill="#3fae5a">لبن</text></svg>`,
  rice:`<svg viewBox="0 0 120 120"><path d="M30 40c0-8 60-8 60 0l6 60c0 6-72 6-72 0z" fill="#e9d3a8"/><path d="M30 40c4 8 56 8 60 0" fill="#fffaf0"/><g fill="#fffaf0"><ellipse cx="44" cy="34" rx="3" ry="6"/><ellipse cx="56" cy="30" rx="3" ry="6"/><ellipse cx="68" cy="32" rx="3" ry="6"/><ellipse cx="78" cy="36" rx="3" ry="6"/></g><rect x="40" y="62" width="40" height="22" rx="4" fill="#e3151c"/><text x="60" y="78" text-anchor="middle" font-family="Tajawal,Tahoma" font-weight="800" font-size="12" fill="#fff">أرز</text></svg>`
 };
+const ph={"meat": "https://images.unsplash.com/photo-1602470520998-f4a52199a3d6?w=600&h=450&fit=crop&q=75", "chicken": "https://images.unsplash.com/photo-1672787153655-0c19308dcc60?w=600&h=450&fit=crop&q=75", "bird": "https://images.pexels.com/photos/34944214/pexels-photo-34944214.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", "veg": "https://images.unsplash.com/photo-1597362925123-77861d3fbac7?w=600&h=450&fit=crop&q=75", "cut": "https://images.unsplash.com/photo-1598295309854-cfa5819004d8?w=600&h=450&fit=crop&q=75", "dairy": "https://images.pexels.com/photos/5953682/pexels-photo-5953682.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", "rice": "https://images.unsplash.com/photo-1643622357625-c013987d90e7?w=600&h=450&fit=crop&q=75"};
 const cats=[['اللحوم','meat'],['الدواجن','chicken'],['الحمام والسمان','bird'],['الخضار','veg'],['الخضار المقطّعة','cut'],['الألبان','dairy'],['الأرز','rice']];
-document.getElementById('cats').innerHTML=cats.map(([n,k])=>`<a class="cat" href="https://salla.sa/kashtafood" target="_blank" rel="noopener">${ic[k]}<b>${n}</b></a>`).join('');
+document.getElementById('cats').innerHTML=cats.map(([n,k])=>`<a class="cat" href="https://salla.sa/kashtafood" target="_blank" rel="noopener"><img src="${ph[k]}" alt="${n}" loading="lazy"><b>${n}</b></a>`).join('');
 const pin='<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c-4 0-7 3-7 7 0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z" fill="#fff"/></svg>';
 const br=[
  ['الحزم','شارع علي بن النقيب، حي الحزم','7 ص – 1 ص','ChIJOTZzDK0RLz4RoMORp4oHVss'],
