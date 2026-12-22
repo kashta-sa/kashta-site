@@ -4,211 +4,165 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>كشتة للتجارة</title>
-<meta name="claude:search" content="موقع تعريفي لشركة تموينات غذائية في الرياض: نبذة عن الشركة، أقسام المنتجات الطازجة، الفروع، ورابط المتجر الإلكتروني والتواصل. تصميم بالأحمر والفحمي والأبيض مع رسم سلة خضار وطماطم كبيرة في الواجهة، يشبه مواقع السوبرماركت والبقالات.">
+<meta name="claude:search" content="موقع شركة تموينات كشتة للمواد الغذائية في الرياض: بانر كبير بصورة خضار طازجة، شبكة منتجاتنا ببطاقات صور عريضة لكل قسم (لحوم، دواجن، حمام، خضار، مقطّعة، ألبان، أرز)، الفروع الخمسة مع الخرائط، والتواصل. تصميم فاتح بالأبيض والرمادي مع لمسات حمراء، يشبه متاجر البقالة الإلكترونية.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
-/* فكرة: لافتة سوق طازج — الطماطم الحمراء من الشعار هي البطل، فحمي للهيكل، أبيض للمحتوى */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141414);--ink:light-dark(#1d1d1d,#f1f1f1);--mute:light-dark(#5f5f5f,#b3b3b3);--soft:light-dark(#f4f4f3,#1e1e1e);--line:light-dark(#e6e6e4,#2c2c2c);--char:#262626;--red:#e3151c;--red2:#b30f15;--leaf:#2f8a3a}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#f6f7f8;--card:#fff;--ink:#1d1d1d;--mute:#666;--line:#e8e8e8;--red:#e3151c;--red2:#b30f15}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Tajawal",Tahoma,sans-serif;overflow-x:clip}
-h1,h2,h3{line-height:1.12;margin:0}h2{font-size:clamp(28px,4vw,40px);font-weight:800}
-a{color:inherit}.wrap{max-width:1240px;margin:0 auto;padding-inline:max(4vw,16px)}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;background:var(--red);color:#fff;font-weight:700;text-decoration:none}.btn:hover{background:var(--red2)}
-.btn.ghost{background:transparent;border:2px solid currentColor}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Tajawal",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.15;margin:0}a{color:inherit}
+.wrap{max-width:1280px;margin:0 auto;padding-inline:max(2.5vw,14px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border-radius:12px;background:var(--red);color:#fff;font-weight:700;text-decoration:none;border:0}.btn:hover{background:var(--red2)}
+.btn.line{background:#fff;color:var(--red);border:1.5px solid var(--red)}.btn.line:hover{background:#fff4f4}
+.ttl{font-size:clamp(22px,2.6vw,28px);font-weight:800;margin:0 0 18px}
 :focus-visible{outline:3px solid #ff8a8e;outline-offset:3px}
-html{scroll-padding-top:80px;scroll-behavior:smooth}
+html{scroll-padding-top:90px;scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
 <style>
-.top{background:var(--char);color:#fff;position:sticky;top:0;z-index:10}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px;flex-wrap:wrap}
-.top img{height:40px;width:auto;display:block}
+.bar{background:#fff;border-bottom:1px solid var(--line);font-size:14px;color:var(--mute)}
+.bar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:40px;flex-wrap:wrap}
+.bar a{text-decoration:none}.bar nav{display:flex;gap:18px}
+.hd{background:#fff;position:sticky;top:0;z-index:10;box-shadow:0 2px 10px rgba(0,0,0,.05)}
+.hd .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:74px;flex-wrap:wrap}
+.hd img{height:38px;width:auto;display:block}
 .nav{display:flex;gap:4px;flex-wrap:wrap}
-.nav a{color:#e9e9e9;text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:500}.nav a:hover{background:#3a3a3a;color:#fff}
-.top .btn{min-height:42px;padding:0 18px}
-@media(max-width:760px){.nav{order:3;width:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:8px}.nav a{flex:none}}
+.nav a{text-decoration:none;padding:10px 14px;border-radius:10px;font-weight:700}.nav a:hover{background:#f2f2f2;color:var(--red)}
+@media(max-width:760px){.nav{order:3;width:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:8px}.nav a{flex:none}.bar nav{display:none}}
 </style>
-<header class="top">
-  <div class="wrap">
-    <a href="#home" aria-label="كشتة — الرئيسية"><img src="logo.png" alt="Kashta كشتة"></a>
-    <nav class="nav" aria-label="القائمة">
-      <a href="#about">من نحن</a><a href="#sections">أقسامنا</a><a href="#branches">فروعنا</a><a href="#contact">تواصل معنا</a>
-    </nav>
-    <a class="btn" href="https://salla.sa/kashtafood" target="_blank" rel="noopener">تسوّق أونلاين</a>
-  </div>
-</header>
+<div class="bar"><div class="wrap">
+  <nav><a href="#about">من نحن</a><a href="#branches">فروعنا</a><a href="#contact">تواصل معنا</a></nav>
+  <span>خدمة العملاء: <a href="https://wa.me/966505333907" target="_blank" rel="noopener" dir="ltr">050 533 3907</a></span>
+</div></div>
+<header class="hd"><div class="wrap">
+  <a href="#home" aria-label="كشتة — الرئيسية"><img src="logo-dark.png" alt="Kashta كشتة"></a>
+  <nav class="nav" aria-label="القائمة"><a href="#products">منتجاتنا</a><a href="#about">من نحن</a><a href="#branches">فروعنا</a><a href="#contact">تواصل معنا</a></nav>
+  <a class="btn" href="https://salla.sa/kashtafood" target="_blank" rel="noopener">تسوّق أونلاين</a>
+</div></header>
 
 <style>
-.hero{background:var(--red);color:#fff;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px;align-items:center;min-height:min(78vh,620px);padding-block:40px}
-.hero h1{font-size:clamp(36px,5.6vw,60px);font-weight:800;margin-bottom:16px}
-.hero p{font-size:19px;max-width:30ch;margin:0 0 28px;opacity:.95}
-.hero .btn{background:#fff;color:var(--red2)}.hero .btn:hover{background:#ffe9ea}
-.hero .btn.ghost{background:transparent;color:#fff;margin-inline-start:8px}.hero .btn.ghost:hover{background:rgba(255,255,255,.12)}
-.hero svg{width:100%;height:auto;display:block}
-@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr);min-height:0}.hero svg{max-width:460px;margin-inline:auto}}
+.hero{padding-block:22px 8px}
+.hb{position:relative;border-radius:22px;overflow:hidden;min-height:clamp(300px,42vw,480px);background:#ddd center/cover no-repeat;display:flex;align-items:center}
+.hb::before{content:"";position:absolute;inset:0;background:linear-gradient(270deg,rgba(255,255,255,.96) 0%,rgba(255,255,255,.88) 34%,rgba(255,255,255,0) 62%)}
+.hb .in{position:relative;padding:clamp(22px,4vw,56px);max-width:560px}
+.hb img.lg{height:clamp(40px,5vw,60px);width:auto;display:block;margin-bottom:18px}
+.hb h1{font-size:clamp(32px,4.6vw,54px);font-weight:800;margin-bottom:12px}
+.hb p{font-size:18px;color:#444;margin:0 0 22px;max-width:34ch}
+.hb .btns{display:flex;gap:10px;flex-wrap:wrap}
+@media(max-width:700px){.hb{align-items:flex-end}.hb::before{background:linear-gradient(0deg,rgba(255,255,255,.97) 0%,rgba(255,255,255,.9) 55%,rgba(255,255,255,.1) 100%)}}
 </style>
-<section class="hero" id="home">
-  <div class="wrap">
-    <div>
+<section class="hero" id="home"><div class="wrap">
+  <div class="hb" style="background-image:url('https://images.unsplash.com/photo-1489450278009-822e9be04dff?w=1800&q=75')">
+    <div class="in">
+      <img class="lg" src="logo-dark.png" alt="Kashta كشتة">
       <h1>طازج كل يوم،<br>من فروعنا لبيتك</h1>
-      <p>تموينات كشتة للمواد الغذائية — لحوم ودواجن وخضار وألبان وأرز، بخمسة فروع في الرياض.</p>
-      <a class="btn" href="https://salla.sa/kashtafood" target="_blank" rel="noopener">اطلب من المتجر</a><a class="btn ghost" href="#branches">أقرب فرع</a>
+      <p>تموينات كشتة للمواد الغذائية — لحوم ودواجن وحمام وخضار وألبان وأرز، بخمسة فروع في الرياض.</p>
+      <div class="btns"><a class="btn" href="https://salla.sa/kashtafood" target="_blank" rel="noopener">اطلب من المتجر</a><a class="btn line" href="#branches">أقرب فرع</a></div>
     </div>
-    <svg viewBox="0 0 560 460" role="img" aria-label="سلة تسوق مليئة بالخضار والطماطم">
-      <ellipse cx="280" cy="420" rx="230" ry="26" fill="#000" opacity=".14"/>
-      <!-- leaves greens back -->
-      <path d="M150 220c-30-90 20-150 60-170-10 60 10 120-20 170z" fill="#3f9a46"/>
-      <path d="M200 215c0-100 60-140 100-150-25 55-20 110-60 150z" fill="#2f8a3a"/>
-      <path d="M380 210c40-80 100-90 130-85-40 30-55 80-100 95z" fill="#3f9a46"/>
-      <!-- carrot -->
-      <path d="M420 200l70-120c6-10 20-4 16 7l-48 128z" fill="#f08a1c"/>
-      <path d="M492 84c4-22 18-30 30-28-6 10-8 20-18 30zM500 92c16-12 32-10 40-2-12 4-22 8-34 8z" fill="#2f8a3a"/>
-      <!-- eggplant -->
-      <path d="M112 230c-10-40 10-80 50-86 30-4 52 24 44 60-8 40-40 58-64 56-18-2-26-14-30-30z" fill="#5a2a6b"/>
-      <path d="M160 146c8-18 26-22 40-14-10 2-18 8-22 18z" fill="#2f8a3a"/>
-      <!-- tomatoes -->
-      <circle cx="330" cy="200" r="70" fill="#c40f15"/>
-      <circle cx="318" cy="186" r="70" fill="#ff3b30"/>
-      <ellipse cx="292" cy="160" rx="18" ry="10" fill="#fff" opacity=".35" transform="rotate(-30 292 160)"/>
-      <path d="M318 120l-14-22 20 10 6-22 8 22 20-10-14 22 26 4-28 8z" fill="#2f8a3a"/>
-      <circle cx="236" cy="230" r="46" fill="#c40f15"/>
-      <circle cx="228" cy="222" r="46" fill="#ff4a3d"/>
-      <path d="M228 178l-9-14 13 6 4-14 5 14 13-6-9 14 17 3-18 5z" fill="#2f8a3a"/>
-      <!-- basket -->
-      <path d="M70 250h420l-40 170H110z" fill="#262626"/>
-      <path d="M70 250h420v26H70z" fill="#3a3a3a"/>
-      <g stroke="#4a4a4a" stroke-width="6"><path d="M150 290l12 120M220 290l6 120M280 290v120M340 290l-6 120M410 290l-12 120"/><path d="M100 330h360M112 375h336"/></g>
-      <rect x="230" y="300" width="100" height="40" rx="8" fill="#e3151c"/>
-      <text x="280" y="328" text-anchor="middle" font-family="Tajawal,Tahoma" font-weight="800" font-size="24" fill="#fff">كشتة</text>
-    </svg>
   </div>
-</section>
+</div></section>
 
 <style>
-.about{padding-block:72px}
-.about .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:48px;align-items:center}
-.about p{color:var(--mute);max-width:62ch}
+.products{padding-block:34px}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:18px}
+.bn{grid-column:span 4;position:relative;display:block;border-radius:18px;overflow:hidden;background:var(--card) center/cover no-repeat;aspect-ratio:16/9;text-decoration:none;box-shadow:0 1px 3px rgba(0,0,0,.06);transition:transform .2s,box-shadow .2s}
+.bn:nth-child(n+4){grid-column:span 3;aspect-ratio:4/3}
+.bn:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(0,0,0,.12)}
+.bn::before{content:"";position:absolute;inset:0;background:linear-gradient(270deg,rgba(255,255,255,.95) 0%,rgba(255,255,255,.75) 38%,rgba(255,255,255,0) 66%)}
+.bn .t{position:absolute;top:50%;right:7%;transform:translateY(-50%);text-align:center}
+.bn img{height:22px;width:auto;display:block;margin:0 auto 8px}
+.bn b{display:block;font-size:clamp(24px,2.6vw,34px);font-weight:800;color:#1f1f1f}
+.bn i{font-style:normal;display:flex;align-items:center;gap:8px;justify-content:center;color:var(--red);font-weight:700;font-size:15px;margin-top:4px}
+.bn i::before,.bn i::after{content:"";width:22px;height:1.5px;background:currentColor}
+@media(max-width:900px){.bn,.bn:nth-child(n+4){grid-column:span 6;aspect-ratio:16/10}}
+@media(max-width:560px){.bn,.bn:nth-child(n+4){grid-column:span 12;aspect-ratio:16/9}}
+</style>
+<section class="products" id="products"><div class="wrap">
+  <h2 class="ttl">منتجاتنا</h2>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<style>
+.about{padding-block:30px}
+.ab{background:var(--card);border-radius:20px;padding:clamp(22px,4vw,44px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:center}
+.ab p{color:var(--mute);margin:0 0 10px;max-width:64ch}
 .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.facts div{background:var(--soft);border-radius:16px;padding:20px}
-.facts b{display:block;font-size:44px;font-weight:800;color:var(--red);line-height:1}
-.facts span{color:var(--mute);font-size:15px}
-@media(max-width:820px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+.facts div{background:var(--bg);border-radius:16px;padding:18px;text-align:center}
+.facts b{display:block;font-size:40px;font-weight:800;color:var(--red);line-height:1.1}
+.facts span{color:var(--mute);font-size:14px}
+@media(max-width:820px){.ab{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="about" id="about">
-  <div class="wrap">
-    <div>
-      <h2>من نحن</h2>
-      <p>كشتة للتجارة — تموينات كشتة للمواد الغذائية — محلات تموينات في الرياض نوفّر احتياجات البيت اليومية: لحوم ودواجن طازجة، حمام وسمان، خضار كاملة ومقطّعة جاهزة للطبخ، ألبان وأرز. تقدر تزورنا في أقرب فرع، أو تطلب من متجرنا الإلكتروني ويوصلك داخل الرياض.</p>
-      <p>«كشتة» علامة تجارية مسجّلة.</p>
-    </div>
-    <div class="facts">
-      <div><b>5</b><span>فروع في الرياض</span></div>
-      <div><b>7</b><span>أقسام طازجة</span></div>
-      <div><b>1</b><span>متجر إلكتروني</span></div>
-    </div>
+<section class="about" id="about"><div class="wrap"><div class="ab">
+  <div>
+    <h2 class="ttl">من نحن</h2>
+    <p>كشتة للتجارة — تموينات كشتة للمواد الغذائية — محلات تموينات في الرياض نوفّر احتياجات البيت اليومية: لحوم ودواجن طازجة، حمام، خضار كاملة ومقطّعة جاهزة للطبخ، ألبان وأرز.</p>
+    <p>تقدر تزورنا في أقرب فرع، أو تطلب من متجرنا الإلكتروني ويوصلك داخل الرياض. «كشتة» علامة تجارية مسجّلة.</p>
   </div>
-</section>
+  <div class="facts"><div><b>5</b><span>فروع في الرياض</span></div><div><b>7</b><span>أقسام طازجة</span></div><div><b>1</b><span>متجر إلكتروني</span></div></div>
+</div></div></section>
 
 <style>
-.sections{background:var(--char);color:#fff;padding-block:72px}
-.sections h2{margin-bottom:8px}.sections .sub{color:#cfcfcf;margin:0 0 32px}
-.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:14px}
-.cat{background:#323232;border-radius:18px;padding:22px 16px;text-align:center;text-decoration:none;color:#fff;transition:transform .15s}
-.cat:hover{transform:translateY(-3px);background:#3a3a3a}
-.cat img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;border-radius:12px;margin:0 0 12px;background:#444}
-.cat{padding:10px 10px 16px}
-.cat b{font-size:18px}
+.branches{padding-block:30px}
+.blist{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px}
+.br{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:6px}
+.br .pin{width:42px;height:42px;border-radius:50%;background:var(--red);display:grid;place-items:center;margin-bottom:6px}
+.br h3{font-size:21px;font-weight:800}.br p{margin:0;color:var(--mute);font-size:15px}
+.br a{margin-top:auto;padding-top:10px}
+.br a.btn{min-height:42px;font-size:15px}
 </style>
-<section class="sections" id="sections">
-  <div class="wrap">
-    <h2>أقسامنا</h2>
-    <p class="sub">كل الأقسام متوفرة في فروعنا وفي المتجر الإلكتروني.</p>
-    <div class="cats" id="cats"></div>
-  </div>
-</section>
+<section class="branches" id="branches"><div class="wrap">
+  <h2 class="ttl">فروعنا في الرياض</h2>
+  <div class="blist" id="blist"></div>
+</div></section>
 
 <style>
-.branches{padding-block:72px}
-.branches h2{margin-bottom:8px}.branches .sub{color:var(--mute);margin:0 0 28px}
-.blist{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px}
-.br{border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:6px}
-.br .pin{width:40px;height:40px;border-radius:50%;background:var(--red);display:grid;place-items:center;margin-bottom:6px}
-.br h3{font-size:22px;font-weight:800}.br p{margin:0;color:var(--mute);font-size:15px}
-.br a{margin-top:auto;color:var(--red);font-weight:700;text-decoration:none;padding-top:8px}
-.note{font-size:13px;color:var(--mute);margin-top:14px}
+.cta{padding-block:30px}
+.ct{background:var(--red);color:#fff;border-radius:20px;padding:clamp(22px,4vw,40px);display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.ct h2{font-size:clamp(24px,3vw,34px);font-weight:800}.ct p{margin:6px 0 0;opacity:.95}
+.ct .btn{background:#fff;color:var(--red2)}
 </style>
-<section class="branches" id="branches">
-  <div class="wrap">
-    <h2>فروعنا في الرياض</h2>
-    <p class="sub">خمسة فروع قريبة منك — والاستلام من الفرع متاح للطلبات الإلكترونية.</p>
-    <div class="blist" id="blist"></div>
-    
-  </div>
-</section>
+<section class="cta"><div class="wrap"><div class="ct">
+  <div><h2>اطلب الحين من متجر كشتة</h2><p>توصيل داخل الرياض، أو استلم من أقرب فرع.</p></div>
+  <a class="btn" href="https://salla.sa/kashtafood" target="_blank" rel="noopener">متجر كشتة ←</a>
+</div></div></section>
 
 <style>
-.cta{background:var(--red);color:#fff;padding-block:56px}
-.cta .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
-.cta h2{font-size:clamp(26px,3.6vw,38px)}.cta p{margin:6px 0 0;opacity:.95}
-.cta .btn{background:#fff;color:var(--red2)}
+footer{background:#fff;border-top:1px solid var(--line);margin-top:30px;padding-block:40px 20px;font-size:15px}
+.fg{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:28px}
+footer img{height:36px;width:auto;margin-bottom:12px}
+footer h3{font-size:18px;font-weight:800;margin-bottom:12px}
+footer p{color:var(--mute);margin:0 0 8px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+footer ul a{text-decoration:none;color:var(--mute)}footer ul a:hover{color:var(--red)}
+.cp{border-top:1px solid var(--line);margin-top:28px;padding-top:16px;text-align:center;color:var(--mute);font-size:14px}
+@media(max-width:760px){.fg{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="cta">
-  <div class="wrap">
-    <div><h2>اطلب الحين من متجر كشتة</h2><p>توصيل داخل الرياض، أو استلم من أقرب فرع.</p></div>
-    <a class="btn" href="https://salla.sa/kashtafood" target="_blank" rel="noopener">متجر كشتة ←</a>
+<footer id="contact"><div class="wrap">
+  <div class="fg">
+    <div><img src="logo-dark.png" alt="Kashta كشتة"><p>تموينات كشتة للمواد الغذائية — طازج كل يوم من فروعنا الخمسة في الرياض.</p></div>
+    <div><h3>روابط مهمة</h3><ul><li><a href="#products">منتجاتنا</a></li><li><a href="#about">من نحن</a></li><li><a href="#branches">فروعنا</a></li><li><a href="https://salla.sa/kashtafood" target="_blank" rel="noopener">المتجر الإلكتروني</a></li></ul></div>
+    <div><h3>تواصل معنا</h3><ul><li><a href="tel:+966505333907">خدمة العملاء: <span dir="ltr">050 533 3907</span></a></li><li><a href="https://wa.me/966505333907" target="_blank" rel="noopener">واتساب: <span dir="ltr">050 533 3907</span></a></li><li><a href="https://salla.sa/kashtafood" target="_blank" rel="noopener">متجر كشتة على سلة</a></li></ul></div>
   </div>
-</section>
-
-<style>
-.contact{padding-block:64px}
-.contact .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
-.contact h2{grid-column:1/-1;margin-bottom:8px}
-.cbox{background:var(--soft);border-radius:18px;padding:22px}
-.cbox span{display:block;color:var(--mute);font-size:15px}
-.cbox b{font-size:22px;direction:ltr;unicode-bidi:isolate;display:inline-block}
-.cbox a{text-decoration:none}
-</style>
-<section class="contact" id="contact">
-  <div class="wrap">
-    <h2>تواصل معنا</h2>
-    <div class="cbox"><span>خدمة العملاء</span><a href="tel:+966505333907"><b>050 533 3907</b></a></div>
-    <div class="cbox"><span>واتساب</span><a href="https://wa.me/966505333907" target="_blank" rel="noopener"><b>050 533 3907</b></a></div>
-    <div class="cbox"><span>المتجر الإلكتروني</span><a href="https://salla.sa/kashtafood" target="_blank" rel="noopener"><b>متجر كشتة</b></a></div>
-  </div>
-</section>
-
-<style>
-footer{background:var(--char);color:#cfcfcf;padding-block:32px;font-size:15px}
-footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
-footer img{height:32px;width:auto}
-</style>
-<footer>
-  <div class="wrap">
-    <img src="logo.png" alt="Kashta كشتة">
-    <span>© <span id="yr"></span> تموينات كشتة للمواد الغذائية — كشتة علامة تجارية مسجّلة</span>
-  </div>
-</footer>
+  <div class="cp">© <span id="yr"></span> تموينات كشتة للمواد الغذائية — كشتة علامة تجارية مسجّلة</div>
+</div></footer>
 
 <script>
 {
-const ic={
- meat:`<svg viewBox="0 0 120 120"><defs><radialGradient id="gm" cx=".4" cy=".35"><stop offset="0" stop-color="#ff6b6b"/><stop offset="1" stop-color="#b3121a"/></radialGradient></defs><path d="M22 62c-4-24 20-42 46-38 22 3 34 20 28 38-6 20-30 32-52 28-12-2-20-14-22-28z" fill="url(#gm)"/><path d="M34 60c2-14 16-24 32-22M40 72c6-8 18-12 30-10" stroke="#ffd3d3" stroke-width="5" fill="none" stroke-linecap="round" opacity=".9"/><path d="M22 62c2 14 10 26 22 28 6 1 12 1 18 0-16-4-30-14-40-28z" fill="#8f0d13" opacity=".5"/><ellipse cx="88" cy="40" rx="10" ry="8" fill="#fff4e6"/><ellipse cx="88" cy="40" rx="5" ry="4" fill="#f1dcc0"/></svg>`,
- chicken:`<svg viewBox="0 0 120 120"><defs><radialGradient id="gc" cx=".4" cy=".35"><stop offset="0" stop-color="#ffd08a"/><stop offset="1" stop-color="#d9822b"/></radialGradient></defs><path d="M30 64c-6-22 10-40 32-40s36 18 30 38c-5 18-22 28-38 26-12-2-20-12-24-24z" fill="url(#gc)"/><path d="M42 50c4-8 12-12 20-12" stroke="#fff3d6" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M56 86l-12 18" stroke="#f7ead7" stroke-width="9" stroke-linecap="round"/><circle cx="40" cy="106" r="6" fill="#f7ead7"/><circle cx="48" cy="108" r="6" fill="#f7ead7"/></svg>`,
- bird:`<svg viewBox="0 0 120 120"><ellipse cx="58" cy="70" rx="34" ry="24" fill="#8a94a3"/><path d="M30 66c10-16 34-20 50-8-14-2-30 2-50 8z" fill="#a9b2bf"/><circle cx="86" cy="44" r="15" fill="#8a94a3"/><path d="M78 56c6 6 14 6 18 2-6 0-12-1-18-2z" fill="#4f9d8a"/><path d="M100 44l12 4-12 4z" fill="#e8a33d"/><circle cx="90" cy="41" r="3" fill="#111"/><path d="M26 70c-12-2-18 4-20 10 10 0 16-4 22-6z" fill="#6c7684"/><path d="M50 92l-4 12M64 92l2 12" stroke="#e8a33d" stroke-width="4" stroke-linecap="round"/></svg>`,
- veg:`<svg viewBox="0 0 120 120"><path d="M74 40c10-22 28-28 36-26-6 14-18 26-36 26z" fill="#3f9a46"/><path d="M80 44l26-26" stroke="#2f7a36" stroke-width="3"/><path d="M84 50c8 0 14 6 12 14L72 104c-3 5-10 3-9-3l9-44c1-4 6-7 12-7z" fill="#f08a1c"/><path d="M78 66h10M74 80h9M71 92h7" stroke="#c96a0c" stroke-width="3" stroke-linecap="round"/><circle cx="46" cy="72" r="30" fill="#e3242b"/><circle cx="40" cy="66" r="30" fill="#ff4438"/><ellipse cx="30" cy="54" rx="8" ry="5" fill="#fff" opacity=".45" transform="rotate(-30 30 54)"/><path d="M40 36l-8-12 12 6 2-12 5 12 11-6-7 12 14 3-15 4z" fill="#2f8a3a"/></svg>`,
- cut:`<svg viewBox="0 0 120 120"><path d="M18 62h84l-8 38c-1 5-5 8-10 8H36c-5 0-9-3-10-8z" fill="#fff" stroke="#d8d8d8" stroke-width="3"/><path d="M18 62h84" stroke="#e3151c" stroke-width="6" stroke-linecap="round"/><g><rect x="28" y="42" width="16" height="16" rx="4" fill="#f08a1c" transform="rotate(-10 36 50)"/><rect x="48" y="36" width="16" height="16" rx="4" fill="#3f9a46" transform="rotate(12 56 44)"/><rect x="68" y="42" width="16" height="16" rx="4" fill="#ff4438" transform="rotate(-6 76 50)"/><rect x="40" y="50" width="14" height="14" rx="4" fill="#f5d34a"/><rect x="60" y="50" width="14" height="14" rx="4" fill="#9c5bc2"/><rect x="80" y="52" width="12" height="12" rx="3" fill="#7cc04b"/></g><text x="60" y="92" text-anchor="middle" font-family="Tajawal,Tahoma" font-weight="800" font-size="13" fill="#e3151c">مقطّع</text></svg>`,
- dairy:`<svg viewBox="0 0 120 120"><path d="M38 24h28v10l10 12v58H28V46l10-12z" fill="#fff" stroke="#dfe6ee" stroke-width="2"/><rect x="36" y="16" width="32" height="10" rx="3" fill="#2f7fd1"/><path d="M28 64h48v26H28z" fill="#2f7fd1"/><path d="M28 64c8-6 16 6 24 0s16 6 24 0" fill="#fff"/><rect x="78" y="62" width="28" height="42" rx="6" fill="#fff" stroke="#dfe6ee" stroke-width="2"/><rect x="76" y="56" width="32" height="10" rx="3" fill="#3fae5a"/><text x="92" y="88" text-anchor="middle" font-family="Tajawal,Tahoma" font-weight="800" font-size="11" fill="#3fae5a">لبن</text></svg>`,
- rice:`<svg viewBox="0 0 120 120"><path d="M30 40c0-8 60-8 60 0l6 60c0 6-72 6-72 0z" fill="#e9d3a8"/><path d="M30 40c4 8 56 8 60 0" fill="#fffaf0"/><g fill="#fffaf0"><ellipse cx="44" cy="34" rx="3" ry="6"/><ellipse cx="56" cy="30" rx="3" ry="6"/><ellipse cx="68" cy="32" rx="3" ry="6"/><ellipse cx="78" cy="36" rx="3" ry="6"/></g><rect x="40" y="62" width="40" height="22" rx="4" fill="#e3151c"/><text x="60" y="78" text-anchor="middle" font-family="Tajawal,Tahoma" font-weight="800" font-size="12" fill="#fff">أرز</text></svg>`
-};
-const ph={"meat": "https://images.unsplash.com/photo-1602470520998-f4a52199a3d6?w=600&h=450&fit=crop&q=75", "chicken": "https://images.unsplash.com/photo-1672787153655-0c19308dcc60?w=600&h=450&fit=crop&q=75", "bird": "https://images.pexels.com/photos/34944214/pexels-photo-34944214.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", "veg": "https://images.unsplash.com/photo-1597362925123-77861d3fbac7?w=600&h=450&fit=crop&q=75", "cut": "https://images.unsplash.com/photo-1598295309854-cfa5819004d8?w=600&h=450&fit=crop&q=75", "dairy": "https://images.pexels.com/photos/5953682/pexels-photo-5953682.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", "rice": "https://images.unsplash.com/photo-1643622357625-c013987d90e7?w=600&h=450&fit=crop&q=75"};
-const cats=[['اللحوم','meat'],['الدواجن','chicken'],['الحمام والسمان','bird'],['الخضار','veg'],['الخضار المقطّعة','cut'],['الألبان','dairy'],['الأرز','rice']];
-document.getElementById('cats').innerHTML=cats.map(([n,k])=>`<a class="cat" href="https://salla.sa/kashtafood" target="_blank" rel="noopener"><img src="${ph[k]}" alt="${n}" loading="lazy"><b>${n}</b></a>`).join('');
+const U=i=>`https://images.unsplash.com/photo-${i}?w=900&q=75&fit=crop`,P=i=>`https://images.pexels.com/photos/${i}/pexels-photo-${i}.jpeg?auto=compress&cs=tinysrgb&w=900`;
+const cats=[
+ ['اللحوم','طازجة يومياً',U('1602470520998-f4a52199a3d6')],
+ ['الدواجن','دجاج طازج',U('1672787153655-0c19308dcc60')],
+ ['الخضار','من المزرعة لبيتك',U('1597362925123-77861d3fbac7')],
+ ['الحمام','طازج يومياً',P('35094938')],
+ ['الخضار المقطّعة','جاهزة للطبخ',U('1598295309854-cfa5819004d8')],
+ ['الألبان','لبن وحليب وزبادي','dairy.svg'],
+ ['الأرز','أجود الأنواع',U('1643622357625-c013987d90e7')]];
+const store='https://salla.sa/kashtafood';
+document.getElementById('grid').innerHTML=cats.map(([n,s,img])=>`<a class="bn" href="${store}" target="_blank" rel="noopener" style="background-image:url('${img}')"><span class="t"><img src="logo-dark.png" alt=""><b>${n}</b><i>${s}</i></span></a>`).join('');
 const pin='<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c-4 0-7 3-7 7 0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z" fill="#fff"/></svg>';
 const br=[
  ['الحزم','شارع علي بن النقيب، حي الحزم','7 ص – 1 ص','ChIJOTZzDK0RLz4RoMORp4oHVss'],
@@ -216,7 +170,7 @@ const br=[
  ['طويق','شارع بلال بن رباح، حي طويق','9 ص – 12 ص','ChIJcYHhCkAZLz4RqIW2jDFIVh4'],
  ['لبن','حي ظهرة لبن','7 ص – 1 ص','ChIJJXw80ZUfLz4Rsz8mQTVY8kw'],
  ['نمار','طريق جبل أجياد، حي نمار','8 ص – 11 م','ChIJdb0aNQA9Lz4RFDj_YdWfRkM']];
-document.getElementById('blist').innerHTML=br.map(([b,a,h,id])=>`<div class="br"><div class="pin">${pin}</div><h3>فرع ${b}</h3><p>${a}، الرياض</p><p>يومياً ${h}</p><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent('أسواق كشتة فرع '+b)}&query_place_id=${id}" target="_blank" rel="noopener">افتح الموقع في الخرائط ←</a></div>`).join('');
+document.getElementById('blist').innerHTML=br.map(([b,a,h,id])=>`<div class="br"><div class="pin">${pin}</div><h3>فرع ${b}</h3><p>${a}، الرياض</p><p>يومياً ${h}</p><a class="btn line" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent('أسواق كشتة فرع '+b)}&query_place_id=${id}" target="_blank" rel="noopener">افتح في الخرائط</a></div>`).join('');
 document.getElementById('yr').textContent=new Date().getFullYear();
 }
 </script>
