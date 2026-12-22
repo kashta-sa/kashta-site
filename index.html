@@ -165,10 +165,10 @@ const store='https://salla.sa/kashtafood';
 document.getElementById('grid').innerHTML=cats.map(([n,s,img,pos])=>`<a class="bn" href="${store}" target="_blank" rel="noopener" style="background-image:url('${img}');background-position:${pos||'center'}"><span class="t"><img src="logo-dark.png" alt=""><b>${n}</b><i>${s}</i></span></a>`).join('');
 const pin='<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c-4 0-7 3-7 7 0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z" fill="#fff"/></svg>';
 const br=[
- ['الحزم','شارع علي بن النقيب، حي الحزم','7 ص – 1 ص','ChIJOTZzDK0RLz4RoMORp4oHVss'],
  ['المهدية','شارع الدهناء (مخرج 34)، حي المهدية','7 ص – 12:30 ص','ChIJxQs8tNUfLz4RtBJMGVIYkK0'],
- ['طويق','شارع بلال بن رباح، حي طويق','9 ص – 12 ص','ChIJcYHhCkAZLz4RqIW2jDFIVh4'],
  ['لبن','حي ظهرة لبن','7 ص – 1 ص','ChIJJXw80ZUfLz4Rsz8mQTVY8kw'],
+ ['الحزم','شارع علي بن النقيب، حي الحزم','7 ص – 1 ص','ChIJOTZzDK0RLz4RoMORp4oHVss'],
+ ['طويق','شارع بلال بن رباح، حي طويق','9 ص – 12 ص','ChIJcYHhCkAZLz4RqIW2jDFIVh4'],
  ['نمار','طريق جبل أجياد، حي نمار','8 ص – 11 م','ChIJdb0aNQA9Lz4RFDj_YdWfRkM']];
 document.getElementById('blist').innerHTML=br.map(([b,a,h,id])=>`<div class="br"><div class="pin">${pin}</div><h3>فرع ${b}</h3><p>${a}، الرياض</p><p>يومياً ${h}</p><a class="btn line" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent('أسواق كشتة فرع '+b)}&query_place_id=${id}" target="_blank" rel="noopener">افتح في الخرائط</a></div>`).join('');
 document.getElementById('yr').textContent=new Date().getFullYear();
