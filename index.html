@@ -47,7 +47,7 @@ html{scroll-padding-top:90px;scroll-behavior:smooth}
 <style>
 .hero{padding-block:22px 8px}
 .hb{position:relative;border-radius:22px;overflow:hidden;min-height:clamp(300px,42vw,480px);background:#ddd center/cover no-repeat;display:flex;align-items:center}
-.hb::before{content:"";position:absolute;inset:0;background:linear-gradient(270deg,rgba(255,255,255,.96) 0%,rgba(255,255,255,.88) 34%,rgba(255,255,255,0) 62%)}
+.hb::before{content:"";position:absolute;inset:0;background:linear-gradient(270deg,rgba(255,255,255,.97) 0%,rgba(255,255,255,.92) 40%,rgba(255,255,255,.25) 66%,rgba(255,255,255,0) 80%)}
 .hb .in{position:relative;padding:clamp(22px,4vw,56px);max-width:560px}
 .hb img.lg{height:clamp(40px,5vw,60px);width:auto;display:block;margin-bottom:18px}
 .hb h1{font-size:clamp(32px,4.6vw,54px);font-weight:800;margin-bottom:12px}
@@ -159,10 +159,10 @@ const cats=[
  ['الخضار','من المزرعة لبيتك',U('1597362925123-77861d3fbac7')],
  ['الحمام','طازج يومياً',P('35094938')],
  ['الخضار المقطّعة','جاهزة للطبخ',U('1598295309854-cfa5819004d8')],
- ['الألبان','لبن وحليب وزبادي','dairy.svg'],
+ ['الألبان','لبن وحليب وزبادي','dairy.svg','left center'],
  ['الأرز','أجود الأنواع',U('1643622357625-c013987d90e7')]];
 const store='https://salla.sa/kashtafood';
-document.getElementById('grid').innerHTML=cats.map(([n,s,img])=>`<a class="bn" href="${store}" target="_blank" rel="noopener" style="background-image:url('${img}')"><span class="t"><img src="logo-dark.png" alt=""><b>${n}</b><i>${s}</i></span></a>`).join('');
+document.getElementById('grid').innerHTML=cats.map(([n,s,img,pos])=>`<a class="bn" href="${store}" target="_blank" rel="noopener" style="background-image:url('${img}');background-position:${pos||'center'}"><span class="t"><img src="logo-dark.png" alt=""><b>${n}</b><i>${s}</i></span></a>`).join('');
 const pin='<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c-4 0-7 3-7 7 0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z" fill="#fff"/></svg>';
 const br=[
  ['الحزم','شارع علي بن النقيب، حي الحزم','7 ص – 1 ص','ChIJOTZzDK0RLz4RoMORp4oHVss'],
